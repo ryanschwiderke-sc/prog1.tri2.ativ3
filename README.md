@@ -73,16 +73,6 @@ O objetivo desta atividade é demonstrar, por meio de exemplos em TypeScript, co
 
 ---
 
-## Roteiro de estudo
-
-1. Comece pelos exemplos 1 a 4. Identifique a classe, o construtor e a linha que cria cada objeto.
-2. Compare os exemplos 5, 6, 9 e 13. Observe onde os atributos são acessados e como o valor passa por um getter ou setter.
-3. Nos exemplos 10 a 16, observe quais métodos a classe filha herda e quais ela precisa implementar ou sobrescrever.
-4. Nos exemplos 22 e 23, localize a condição que dispara o erro e acompanhe a execução até o bloco `catch`.
-
-Para conferir se entendeu um exemplo, preveja a saída, altere um valor no Playground e execute o código novamente.
-
----
 ## 📌 Observação
 
 Cada exemplo foi desenvolvido separadamente para facilitar a compreensão de cada conceito de POO.
